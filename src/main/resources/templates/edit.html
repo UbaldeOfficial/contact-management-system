@@ -1,0 +1,6 @@
+<form method = "post" th:action="@{/update}" th:object="${contacts}">
+	 <input type = "hidden" th:field="*{id}" />
+	Name <input type = "text" th:field="*{name}" /> <br>
+	Phone <input type = "text" th:field="*{phone}" /><br /><br>
+	<input type = "submit" value = "save changes">
+</form>
